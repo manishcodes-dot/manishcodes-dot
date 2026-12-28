@@ -19,7 +19,7 @@
     <img
       src="https://raw.githubusercontent.com/manishcodes-dot/manishcodes-dot/output/tulkun/tulkun.gif"
       width="280"
-      alt="Tulkun Breaching Animation"
+      alt="My Tulkun - Breach Camera View"
     />
   </a>
 </p>
