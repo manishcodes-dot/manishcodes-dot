@@ -1,23 +1,24 @@
+<p align="center">
+  <img src="./images/everything1.jpeg" width="250" alt="Profile" />
+</p>
 
-<table>
-  <tr>
-    <td width="150" align="center" valign="middle">
-      <img
-    <p align="center">
-<img src="./images/everything1.jpeg" width="250" alt="Profile" /></p>
-    </td>
-    <td valign="middle">
-      <h1 style="margin: 0;">Manish Rana</h1>
-      <h3 style="margin: 4px 0;">Developer · IT Student</h3>
-      <h3>
-        <b>Things I love to do:</b> Building things with code and exploring technology.
-      </p>
-      <h3>
-        Nepal · <a href="https://rana-manish.com.np">Portfolio</a>
-      </p>
-    </td>
-  </tr>
-</table>
+<h1 align="center">Manish Rana</h1>
+
+<h3 align="center">Developer · IT Student</h3>
+
+<p align="center">
+  <b>Things I love to do:</b> Building things with code and exploring technology.
+</p>
+
+<p align="center">
+  Nepal · <a href="https://rana-manish.com.np">Portfolio</a>
+</p>
+
+<img
+  src="https://raw.githubusercontent.com/manishcodes-dot/manishcodes-dot/main/tulkun/tulkun.gif"
+  width="100%"
+  alt="GitHub Contribution Whale"
+/>
   
   <img
     src="https://raw.githubusercontent.com/manishcodes-dot/manishcodes-dot/main/tulkun/tulkun.gif"
