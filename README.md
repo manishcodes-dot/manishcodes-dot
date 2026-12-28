@@ -17,16 +17,16 @@
 <p align="center">
   <img
     src="https://raw.githubusercontent.com/manishcodes-dot/manishcodes-dot/output/tulkun/tulkun.gif?v=2"
-    width="280"
+    width="100%"
     alt="Tulkun Breach Camera"
   />
 </p>
 
-  <img
+  <!-- <img
     src="https://raw.githubusercontent.com/manishcodes-dot/manishcodes-dot/main/tulkun/tulkun.gif"
     width="100%"
     alt="GitHub Contribution Whale"
-  />
+  /> -->
 
 
 
