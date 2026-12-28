@@ -15,11 +15,13 @@
 </p>
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/manishcodes-dot/manishcodes-dot/output/tulkun/tulkun.gif"
-    width="100%"
-    alt="Tulkun Breach View"
-  />
+  <a href="https://github.com/PramudithaN/git-tulkun">
+    <img
+      src="https://raw.githubusercontent.com/manishcodes-dot/manishcodes-dot/output/tulkun/tulkun.gif"
+      width="280"
+      alt="Tulkun Breaching Animation"
+    />
+  </a>
 </p>
 
   <img
