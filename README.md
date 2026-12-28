@@ -14,12 +14,14 @@
   Nepal · <a href="https://rana-manish.com.np">Portfolio</a>
 </p>
 
-<img
-  src="https://raw.githubusercontent.com/manishcodes-dot/manishcodes-dot/main/tulkun/tulkun.gif"
-  width="100%"
-  alt="GitHub Contribution Whale"
-/>
-  
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/manishcodes-dot/manishcodes-dot/output/tulkun/tulkun.gif"
+    width="100%"
+    alt="Tulkun Breach View"
+  />
+</p>
+
   <img
     src="https://raw.githubusercontent.com/manishcodes-dot/manishcodes-dot/main/tulkun/tulkun.gif"
     width="100%"
