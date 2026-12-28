@@ -17,7 +17,7 @@
 <p align="center">
   <img
     src="https://raw.githubusercontent.com/manishcodes-dot/manishcodes-dot/output/tulkun/tulkun.gif?v=2"
-    width="200px"
+    width="50%"
     alt="Tulkun Breach Camera"
   />
 </p>
