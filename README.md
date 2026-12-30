@@ -44,10 +44,10 @@
   <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" alt="Backend technologies" />
 </p>
 
-### Tools
+### Development and Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,linux,postman,docker" alt="Development tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,linux,postman,docker,jest" alt="Development tools" />
 </p>
 
 
